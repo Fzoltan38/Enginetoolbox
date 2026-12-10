@@ -1,0 +1,6 @@
+@EngineToolBoxApi_HostAddress = http://localhost:5140
+
+GET {{EngineToolBoxApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
